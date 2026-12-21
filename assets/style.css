@@ -111,7 +111,7 @@ nav.tabs a[aria-current="page"]{color:var(--accent)}
 nav.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 footer{color:var(--muted);font-size:13px;padding:28px 16px 12px;text-align:center}
 .footlinks a{color:var(--muted)}
-@media (min-width:800px){.hero h1,.venue h1{font-size:34px}}
+@media (min-width:800px){.hero h1,.venue h1{font-size:34px}.chips{flex-wrap:wrap}}
 .b.feat{background:var(--accent);color:#fff}
 .kit{display:flex;flex-direction:column;gap:10px;background:#fdf6ec;border:1px solid #efdcc0;border-radius:12px;padding:14px;margin:22px 0 4px}
 .kit p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
